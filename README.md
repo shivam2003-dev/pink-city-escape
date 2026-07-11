@@ -1,6 +1,6 @@
 # Pink City Escape
 
-A premium, animated Jaipur weekend quest for six players and three couples.
+A premium, animated Jaipur weekend quest for six friends.
 
 ## Local preview
 
